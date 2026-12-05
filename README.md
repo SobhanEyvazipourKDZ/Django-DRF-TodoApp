@@ -30,7 +30,7 @@
 To get this repository, run the following command inside your git enabled terminal
 
 ```bash
-git clone https://github.com/SobhanEyvazipoorKDZ/Django-DRF-TodoApp
+git clone https://github.com/SobhanEyvazipourKDZ/Django-DRF-TodoApp
 ```
 
 ### Getting ready
